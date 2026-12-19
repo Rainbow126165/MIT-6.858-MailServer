@@ -8,7 +8,7 @@
 - Debian 13.8；Nginx 1.26.3；PHP 8.4 FPM + `php8.4-sqlite3`；Postfix 3.10.13。
 - Postfix 仅监听回环地址，`smtp` 客户端关闭 chroot，不开放公网中继。
 - 上游 SMTP：`smtp.***.com:465`，SMTPS，TLS 1.2+，SMTP AUTH（LOGIN/PLAIN）。
-- 收件人仅限 `***.***.cn` 及其子域；每封邮件另向 `FROM_ADDR` 发送一份隐藏备份副本。
+- 收件人仅限 `***.***` 及其子域；每封邮件另向 `FROM_ADDR` 发送一份隐藏备份副本。
 - Nginx 每 IP 限流 30 次/分钟，突发 10 次。
 
 ## 文件布局
