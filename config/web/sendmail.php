@@ -177,7 +177,7 @@ $to = trim($toRaw);
 $code = trim($payloadRaw);
 
 if (!valid_recipient($to, $allowedDomains)) {
-    respond_text(403, 'Invalid recipient. That domain is not allowed.');
+    respond_text(403, 'Please use an ' . '@' . implode(' or @', $allowedDomains) . ' e-mail address');
 }
 if (!preg_match('/^[a-zA-Z0-9=#,]{0,200}$/D', $code)) {
     respond_text(400, 'Invalid payload. Only accepts strings of up to 200 characters made up of numbers, letters, or specific characters (including #=,).');
