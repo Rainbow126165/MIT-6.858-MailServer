@@ -1,7 +1,7 @@
 # MIT 6.858 邮件系统部署
 
-原课程网址：`http://css.csail.mit.edu/6.858/2014/labs/sendmail.php`
-本项目部署网址：`http://<SERVER_IP>/6.858/2014/labs/sendmail.php`
+原课程网址：`http://css.csail.mit.edu/6.858/2014/labs/sendmail.php`   
+本项目部署网址：`http://<SERVER_IP>/6.858/2014/labs/sendmail.php`   
 
 ## 软件配置与邮件规则
 
